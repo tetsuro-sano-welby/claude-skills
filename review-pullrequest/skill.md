@@ -1,0 +1,13 @@
+---
+description: Review the pull request provided as an argument.
+disable-model-invocation: true
+---
+
+Review the pull request provided as $ARGUMENTS.
+and output the result file in Japanese.
+
+1. Review the pull request using the provided URL.
+
+2. Determine whether it is ready to be merged or if changes are required ("Request changes").
+
+3. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/result.md`.
