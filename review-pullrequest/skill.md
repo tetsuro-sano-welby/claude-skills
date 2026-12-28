@@ -12,4 +12,5 @@ and output the result file in Japanese.
 
 3. Please label your points as either MUST or SHOULD or BETTER or NITS.
 
-4. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/result.md`.
+4. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/{REPO_NAME}/{PR_NUMBER}.md`.
+if directory does not exist, create it.
