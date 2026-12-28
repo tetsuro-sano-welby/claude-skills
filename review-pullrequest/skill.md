@@ -10,4 +10,6 @@ and output the result file in Japanese.
 
 2. Determine whether it is ready to be merged or if changes are required ("Request changes").
 
-3. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/result.md`.
+3. Please label your points as either MUST or NITS.
+
+4. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/result.md`.
