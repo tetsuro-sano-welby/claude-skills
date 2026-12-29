@@ -19,7 +19,7 @@ If the pull request includes URLs—such as those for JIRA or Backlog tickets—
 | NITS | Optional | Minor formatting or refactoring suggestions. Can be fixed or left unfixed. |
 
 
-3. Determine whether it is ready to be merged or if changes are required ("Request changes").
+3. Determine whether the pull request is "Approved" or has "Changes requested.".
 
 4. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/{REPO_NAME}/{PR_NUMBER}.md`.  
 if directory does not exist, create it.
