@@ -10,7 +10,15 @@ and output the result file in Japanese.
 
 2. Determine whether it is ready to be merged or if changes are required ("Request changes").
 
-3. Please label your points as either MUST or SHOULD or BETTER or NITS.
+3. Please label your points as either MUST or SHOULD or BETTER or NITS.  
 
-4. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/{REPO_NAME}/{PR_NUMBER}.md`.
+| category | Need for correction? | Situations for use |
+|---|---|---|
+| MUST | Required | Critical defect or deviation from specifications. Must be fixed before it can be merged. |
+| SHOULD | Recommended | Bug not present but would improve quality or readability. |
+| BETTER | Optional | Alternative approach suggested. This might be better. |
+| NITS | Optional | Minor formatting or refactoring suggestions. Can be fixed or left unfixed. |
+
+
+4. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/{REPO_NAME}/{PR_NUMBER}.md`.  
 if directory does not exist, create it.
