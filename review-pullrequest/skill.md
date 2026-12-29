@@ -6,7 +6,8 @@ disable-model-invocation: true
 Review the pull request provided as $ARGUMENTS.
 and output the result file in Japanese.
 
-1. Review the pull request using the provided URL.
+1. Review the pull request using the provided URL.  
+If the pull request includes URLs—such as those for JIRA or Backlog tickets—please review the pages at those links to ensure that the information in the PR description is accurate and that the implementation correctly meets the specified requirements.
 
 2. Please label your points as either MUST or SHOULD or BETTER or NITS.  
 
