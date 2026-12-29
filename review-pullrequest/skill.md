@@ -8,9 +8,7 @@ and output the result file in Japanese.
 
 1. Review the pull request using the provided URL.
 
-2. Determine whether it is ready to be merged or if changes are required ("Request changes").
-
-3. Please label your points as either MUST or SHOULD or BETTER or NITS.  
+2. Please label your points as either MUST or SHOULD or BETTER or NITS.  
 
 | category | Need for correction? | Situations for use |
 |---|---|---|
@@ -19,6 +17,8 @@ and output the result file in Japanese.
 | BETTER | Optional | Alternative approach suggested. This might be better. |
 | NITS | Optional | Minor formatting or refactoring suggestions. Can be fixed or left unfixed. |
 
+
+3. Determine whether it is ready to be merged or if changes are required ("Request changes").
 
 4. Output the results in Japanese to `/Users/tetsuro.sano/Desktop/temp/{REPO_NAME}/{PR_NUMBER}.md`.  
 if directory does not exist, create it.
